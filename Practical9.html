@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+  <style>
+    body { font-family: Arial; margin: 0; background: #f2f2f2; }
+    header { background: navy; color: white; padding: 15px; }
+    nav { background: #333; padding: 10px; }
+    nav a { color: white; margin-right: 20px; text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    section { background: white; margin: 15px; padding: 15px; border-radius: 8px; }
+    input, textarea { padding: 8px; width: 250px; margin-bottom: 10px; }
+    button { background: navy; color: white; border: none; padding: 10px 20px; cursor: pointer; }
+    button:hover { background: royalblue; }
+    #message { display: none; color: green; }
+    #message:target { display: block; }
+  </style>
+</head>
+<body>
+  <header><h1>Student Portal</h1></header>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#notices">Notices</a>
+    <a href="#help">Help</a>
+  </nav>
+
+  <section id="home">
+    <h2>Welcome, Student</h2>
+    <p>Check notices and send your queries here.</p>
+  </section>
+
+  <section id="notices">
+    <h2>Notices (sample)</h2>
+    <ul>
+      <li>Lab files are to be submitted this week.</li>
+      <li>Library is open till 6 PM.</li>
+    </ul>
+  </section>
+
+  <section id="help">
+    <h2>Ask a Query</h2>
+    <form action="#message">
+      <label>Name:<br><input type="text" required></label><br>
+      <label>Query:<br><textarea rows="3" required></textarea></label><br>
+      <button type="submit">Send</button>
+    </form>
+    <p id="message">Thank you! Your query form was submitted.</p>
+  </section>
+</body>
+</html>

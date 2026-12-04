@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Student Portal</title>
+  <style>
+    body { font-family: Arial; margin: 20px; line-height: 1.5; }
+    nav a { margin-right: 20px; }
+    a:focus, input:focus, textarea:focus, button:focus { outline: 3px solid orange; }
+    .skip { position: absolute; left: -999px; }
+    .skip:focus { left: 10px; top: 10px; background: yellow; padding: 8px; }
+    img { max-width: 100%; }
+    input, textarea { padding: 8px; width: 250px; }
+  </style>
+</head>
+<body>
+  <a href="#main" class="skip">Skip to main content</a>
+  <header><h1>Student Portal</h1></header>
+  <nav aria-label="Main menu">
+    <a href="#about">About</a>
+    <a href="#help">Help</a>
+  </nav>
+
+  <main id="main">
+    <section id="about">
+      <h2>Our Campus</h2>
+      <img src="media/campus.jpg" alt="DESCRIBE YOUR IMAGE" width="400">
+    </section>
+
+    <section id="help">
+      <h2>Ask a Query</h2>
+      <form action="#">
+        <p><label for="name">Name (required)</label><br>
+          <input type="text" id="name" required></p>
+        <p><label for="email">Email (required)</label><br>
+          <input type="email" id="email" required></p>
+        <p><label for="query">Your query</label><br>
+          <textarea id="query" rows="3"></textarea></p>
+        <button type="submit">Send Query</button>
+      </form>
+    </section>
+  </main>
+
+  <footer><p>Contact: help@example.com</p></footer>
+</body>
+</html>

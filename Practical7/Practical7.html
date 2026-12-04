@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration Validation</title>
+</head>
+<body>
+  <h1>Student Registration Form</h1>
+  <form action="thanks.html" method="get">
+    <p><label>Name:<br>
+      <input type="text" name="name" required minlength="3" maxlength="20"
+             pattern="[A-Za-z ]+" title="Use letters only"></label></p>
+
+    <p><label>Email:<br>
+      <input type="email" name="email" required></label></p>
+
+    <p><label>Mobile (10 digits):<br>
+      <input type="text" name="mobile" required pattern="[0-9]{10}"
+             title="Enter 10 digits"></label></p>
+
+    <p><label>Age (17 to 30):<br>
+      <input type="number" name="age" required min="17" max="30"></label></p>
+
+    <input type="submit" value="Register">
+  </form>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Menu</title>
+  <style>
+    body { font-family: Arial; margin: 0; background: #f4f4f4; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: darkred;
+      color: white;
+      padding: 10px 20px;
+    }
+    .menu {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+    }
+    .item {
+      flex: 1 1 250px;
+      max-width: 350px;
+      background: white;
+      border-radius: 8px;
+      padding: 20px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Campus Cafe</h1>
+    <p>Sample Menu</p>
+  </header>
+  <main class="menu">
+    <div class="item"><h2>Sandwich</h2><p>Rs. 50</p></div>
+    <div class="item"><h2>Samosa</h2><p>Rs. 15</p></div>
+    <div class="item"><h2>Noodles</h2><p>Rs. 70</p></div>
+    <div class="item"><h2>Dosa</h2><p>Rs. 60</p></div>
+    <div class="item"><h2>Cold Coffee</h2><p>Rs. 45</p></div>
+    <div class="item"><h2>Tea</h2><p>Rs. 10</p></div>
+  </main>
+</body>
+</html>

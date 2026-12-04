@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pseudo Classes and Elements</title>
+  <style>
+    body { font-family: Arial; margin: 30px; }
+
+    /* pseudo-classes */
+    a:hover { color: red; }
+    a:active { color: green; }
+    input:focus { background: lightyellow; border: 2px solid orange; }
+    li:first-child { font-weight: bold; }
+    li:last-child { color: purple; }
+    li:nth-child(even) { background: #eee; }
+
+    /* pseudo-elements */
+    p::first-letter { font-size: 2rem; color: navy; }
+    p::first-line { font-weight: bold; }
+    blockquote::before { content: "\201C"; font-size: 2rem; }
+    blockquote::after { content: "\201D"; font-size: 2rem; }
+    a::after { content: " \2192"; }
+    .new::after {
+      content: "NEW";
+      background: red;
+      color: white;
+      font-size: 0.7rem;
+      padding: 2px 6px;
+      margin-left: 8px;
+    }
+    li::before { content: "\2713  "; color: green; }
+    ul { list-style: none; width: 300px; }
+  </style>
+</head>
+<body>
+  <h1 class="new">Web Workshop</h1>
+  <p>This workshop teaches the basics of web design to beginners.<br>
+     Students will build a small page.</p>
+
+  <blockquote>Practice makes learning easier.</blockquote>
+
+  <ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>Flexbox</li>
+    <li>Media Queries</li>
+  </ul>
+
+  <p><a href="#">Register here</a></p>
+  <label>Your name: <input type="text"></label>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration</title>
+</head>
+<body>
+  <h1>Student Registration Form</h1>
+  <form action="#" method="post">
+    <p><label>Name: <input type="text" name="name" placeholder="Enter your name"></label></p>
+    <p><label>Email: <input type="email" name="email" placeholder="Enter your email"></label></p>
+    <p><label>Password: <input type="password" name="password"></label></p>
+
+    <p>Gender:
+      <label><input type="radio" name="gender" value="male"> Male</label>
+      <label><input type="radio" name="gender" value="female"> Female</label>
+    </p>
+
+    <p>Hobbies:
+      <label><input type="checkbox" name="hobby" value="music"> Music</label>
+      <label><input type="checkbox" name="hobby" value="sports"> Sports</label>
+      <label><input type="checkbox" name="hobby" value="coding"> Coding</label>
+    </p>
+
+    <p><label>Branch:
+      <select name="branch">
+        <option>CSE</option>
+        <option>ECE</option>
+        <option>ME</option>
+      </select>
+    </label></p>
+
+    <p><label>Address:<br>
+      <textarea name="address" rows="4" cols="30"></textarea>
+    </label></p>
+
+    <input type="submit" value="Register">
+    <input type="reset" value="Reset">
+  </form>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Product Cards</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial; background: #eee; margin: 20px; }
+    .card {
+      display: inline-block;
+      vertical-align: top;
+      width: 260px;
+      height: 220px;
+      margin: 15px;
+      padding: 20px;
+      border: 2px solid navy;
+      border-radius: 10px;
+      background: white;
+    }
+    .sale { background: lightyellow; border: 4px dashed orange; }
+    .price { color: green; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Our Products (sample)</h1>
+
+  <div class="card">
+    <h2>Notebook</h2>
+    <p>200 pages, ruled.</p>
+    <p class="price">Rs. 60</p>
+  </div>
+
+  <div class="card sale">
+    <h2>Pen Set</h2>
+    <p>Pack of five pens.</p>
+    <p class="price">Rs. 50 (Offer)</p>
+  </div>
+
+  <div class="card">
+    <h2>Backpack</h2>
+    <p>Fits a laptop and books.</p>
+    <p class="price">Rs. 899</p>
+  </div>
+</body>
+</html>

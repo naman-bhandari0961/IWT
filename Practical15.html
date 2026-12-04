@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News Portal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: Arial; margin: 0; background: #f2f2f2; }
+    header {
+      background: black;
+      color: white;
+      text-align: center;
+      padding: 2vh 2vw;
+    }
+    header h1 { font-size: 2.5rem; margin: 0; }
+    .news {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1rem;
+      width: 90%;
+      margin: 2vh auto;
+    }
+    article { background: white; padding: 1em; border-radius: 8px; }
+
+    /* tablet */
+    @media (max-width: 900px) {
+      .news { grid-template-columns: repeat(2, 1fr); }
+    }
+    /* mobile */
+    @media (max-width: 600px) {
+      .news { grid-template-columns: 1fr; width: 95%; }
+      header h1 { font-size: 7vw; }
+    }
+  </style>
+</head>
+<body>
+  <header><h1>Daily Campus News</h1></header>
+  <main class="news">
+    <article><h2>Sports</h2><p>Sample: Inter-college matches begin soon.</p></article>
+    <article><h2>Technology</h2><p>Sample: A coding workshop is planned.</p></article>
+    <article><h2>Library</h2><p>Sample: New books have been added.</p></article>
+    <article><h2>Culture</h2><p>Sample: Music club auditions are open.</p></article>
+    <article><h2>Exams</h2><p>Sample: Date sheet will be shared soon.</p></article>
+    <article><h2>Clubs</h2><p>Sample: Join the robotics club.</p></article>
+  </main>
+</body>
+</html>

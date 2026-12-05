@@ -1,0 +1,1 @@
+This page has deliberate errors (wrong stylesheet name, bad closing tags, broken link, missing alt, CSS typos).

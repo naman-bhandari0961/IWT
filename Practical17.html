@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Animations</title>
+  <style>
+    body { font-family: Arial; margin: 30px; background: #eef2f7; }
+
+    img { width: 200px; transition: transform 0.5s; }
+    img:hover { transform: rotate(5deg) scale(1.1); }
+
+    button {
+      padding: 12px 25px; background: navy; color: white; border: none;
+      transition: background 0.3s, transform 0.3s;
+    }
+    button:hover { background: crimson; transform: translateY(-5px); }
+
+    .card {
+      width: 200px; padding: 20px; margin: 20px 0; background: white;
+      transition: transform 0.4s;
+    }
+    .card:hover { transform: skew(-5deg) scale(1.05); }
+
+    .ball {
+      width: 50px; height: 50px; border-radius: 50%; background: orange;
+      animation: bounce 1s infinite alternate;
+    }
+    @keyframes bounce {
+      from { transform: translateY(0); }
+      to   { transform: translateY(60px); }
+    }
+
+    .loader {
+      width: 40px; height: 40px; margin-top: 90px;
+      border: 6px solid #ccc; border-top-color: navy; border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+  </style>
+</head>
+<body>
+  <h1>Transforms and Animations</h1>
+  <img src="photo.jpg" alt="Sample photo"><br><br>
+  <button>Hover Me</button>
+  <div class="card">Hover over this card</div>
+  <div class="ball"></div>
+  <div class="loader"></div>
+</body>
+</html>
